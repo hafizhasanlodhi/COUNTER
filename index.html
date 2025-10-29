@@ -9,18 +9,16 @@
 </head>
 
 <body>
- <div>
+ <div id="main">
   <h1>Counter</h1>
-
- </div>
- <div>
   <h2>0</h2>
+  <div id="buttons">
+   <button class="btn" onclick="inc()">+</button>
+   <button id="btnReset" onclick="reset()">RESET</button>
+   <button class="btn" onclick="dcr()">-</button>
+  </div>
  </div>
- <div><button onclick="inc()">INCREAS</button>
-  <button onclick="dcr()">DECREASE</button>
-  <button onclick="reset()">RESET</button>
- </div>
- <script src="aap.js"></script>
+ <script src="app.js"></script>
 </body>
 
 </html>
